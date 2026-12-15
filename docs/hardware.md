@@ -4,7 +4,7 @@
 
 The project report (pp. 3–8) describes a discrete Intel 8086 system on breadboards with a regulated 5 V rail, address latches, data transceivers, decoder and external EEPROM. Photos show the initial CPU installation, final labeled assembly, and lab-trainer probing.
 
-![Initial CPU assembly](../images/hardware/cpu-assembly.jpg)
+![Initial CPU assembly](../images/hardware/assembly/cpu-assembly.jpg)
 
 | Signal | Reported setup / design intent |
 |---|---|
@@ -30,4 +30,4 @@ Two 74LS245 devices can buffer D0–D7 and D8–D15. For a proposed minimum-mode
 
 The original notes describe a 74LS138 using A13–A15 as its three select inputs, and an AT28C64B. A decoder fed only those bits will alias selections over the upper address bits unless qualified elsewhere. The 8086 selects even/odd byte banks using A0 and BHE#. A single 8-bit EEPROM on the lower lane cannot provide general instruction fetch across both lanes. The report does not document how this was resolved. See [the proposed memory design](memory-map.md) for a complete logical alternative.
 
-![Final labeled breadboard](../images/hardware/assembled-system.jpg)
+![Final labeled breadboard](../images/hardware/assembly/assembled-system.jpg)

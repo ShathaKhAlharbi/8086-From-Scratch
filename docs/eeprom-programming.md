@@ -10,7 +10,7 @@
 
 | Buffer view | Programming dialog |
 |---|---|
-| ![Original buffer screenshot](../images/hardware/eeprom-buffer.jpg) | ![Original programming screenshot](../images/hardware/programmer-software.jpg) |
+| ![Original buffer screenshot](../images/hardware/programming/eeprom-buffer.jpg) | ![Original programming screenshot](../images/hardware/programming/programmer-software.jpg) |
 
 The report states programming was successful; no independent read-back file or original binary is available. The software/programmer pairing is transcribed as reported and has not been independently verified.
 

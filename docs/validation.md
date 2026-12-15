@@ -2,9 +2,9 @@
 
 ## Original observations
 
-![Signal probing](../images/hardware/signal-probing.jpg)
+![Signal probing](../images/hardware/testing/signal-probing.jpg)
 
-![Oscilloscope screen](../images/hardware/oscilloscope.jpg)
+![Oscilloscope screen](../images/hardware/testing/oscilloscope.jpg)
 
 Page 9 documents using a Tektronix TDS 2024C oscilloscope to observe CLK, ALE and RESET, and discusses READY and interrupts. The scope photograph establishes signal activity; channel assignments, precise timing values and raw captures are not available. The report describes the system as operating correctly, but the surviving evidence does not establish verified execution from external EEPROM.
 
