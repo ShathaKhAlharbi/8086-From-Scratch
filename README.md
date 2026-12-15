@@ -4,8 +4,9 @@
 
 A discrete-logic implementation of an Intel 8086 microprocessor system, built on solderless breadboards to explore multiplexed buses, memory interfacing, control signals and external EEPROM programming.
 
-![Original assembled 8086 hardware with labeled ICs](images/hardware/assembled-system.jpg)
-*Original team prototype — recovered from the project report, page 6 (reduced-resolution preview).*
+![8086 system block diagram](images/diagrams/architecture.svg)
+
+[Hardware gallery](docs/hardware-gallery.md) · [Bus timing](docs/bus-timing.md) · [Firmware](firmware/) · [Validation](docs/validation.md)
 
 ## Project overview
 
@@ -16,8 +17,6 @@ A discrete-logic implementation of an Intel 8086 microprocessor system, built on
 - Explored an 8255A programmable peripheral interface driving a seven-segment display as a bonus schematic.
 
 ## System architecture
-
-![8086 system block diagram](images/diagrams/architecture.svg)
 
 The diagram summarizes the reported design intent; it is not a pin-verified as-built netlist. The original report names an 8 KiB (8K × 8-bit) EEPROM, but does not establish both 8086 memory banks or complete 20-bit address decoding. A proposed two-bank bootable extension is documented separately below.
 
@@ -39,13 +38,11 @@ See the [bill of materials](hardware/bom.csv) and [hardware design notes](docs/h
 
 ## Physical implementation and validation
 
-| Initial processor setup | Control-signal setup |
-|---|---|
-| ![8086 on breadboard](images/hardware/cpu-assembly.jpg) | ![Lab trainer and probes](images/hardware/clock-reset-setup.jpg) |
-| **Oscilloscope observation** | **EEPROM programming** |
-| ![Original oscilloscope waveforms](images/hardware/oscilloscope.jpg) | ![Original EEPROM software](images/hardware/programmer-software.jpg) |
+Original breadboard assembly, clock/reset setup, oscilloscope captures, and EEPROM programming screenshots are organized in the [hardware photograph gallery](docs/hardware-gallery.md). Each image links directly to its source file for inspection at native resolution.
 
-For more original photographs, see [hardware image gallery](images/hardware/).
+![Conceptual bus timing](images/diagrams/bus-timing.svg)
+
+*Conceptual read-cycle timing, not a captured waveform.*
 
 The report documents clock, ALE and RESET observation, and an EEPROM erase/write/verify workflow. No raw traces, clock frequency, ROM dump, original assembly source, or verified end-to-end instruction execution log were preserved. The photographs establish the physical work; they do not independently establish a successful ROM boot. See [validation notes](docs/validation.md).
 
@@ -62,6 +59,12 @@ python -m unittest discover -s tests -v
 ```
 
 Each build emits a 16 KiB logical ROM and separate 8 KiB even/odd bank images in `build/`. The Python tool uses explicit 8086 instruction encodings; NASM-style equivalents are included for readability. These images target the proposed extension only, not the unverified original wiring. Tests check address mapping, reset-vector placement and bank interleaving; they do not emulate a CPU.
+
+## Optional peripheral interface
+
+![8255A display interface](images/diagrams/io-interface.svg)
+
+The display extension is a proposed design based on the reported bonus schematic. See [I/O design notes](docs/io-interface.md) for the register map and connection assumptions.
 
 ## Repository guide
 
@@ -80,4 +83,4 @@ Microprocessor architecture · Digital logic · Breadboard prototyping · Bus in
 
 ## Credits and scope
 
-Originally completed as a team microprocessor systems project. Original project photos are cropped from the team report and published as reduced-resolution previews. The repository is a retrospective documentation and engineering extension, not a claim that every proposed circuit or demo was implemented during the original project. No institutional or student identifiers are redistributed.
+Originally completed as a team microprocessor systems project. Original project photos are cropped from the team report. Their detail is limited by the source photography. The repository is a retrospective documentation and engineering extension, not a claim that every proposed circuit or demo was implemented during the original project. No institutional or student identifiers are redistributed.
