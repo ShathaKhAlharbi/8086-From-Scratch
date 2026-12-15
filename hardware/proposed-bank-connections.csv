@@ -1,0 +1,13 @@
+source,destination,notes
+CPU AD0-AD7,Lower address latch D0-D7,ALE transparent in T1
+CPU AD8-AD15,Upper address latch D0-D7,ALE transparent in T1
+CPU A16-A19 and BHE#,High address latch,Retain address and bank select
+Latched CPU A1-A13,Both EEPROM A0-A12,Common word address
+Buffered CPU D0-D7,Even EEPROM D0-D7,Lower lane
+Buffered CPU D8-D15,Odd EEPROM D0-D7,Upper lane
+Full ROM decode and A0,Even EEPROM CE#,Active low when ROM selected and A0 low
+Full ROM decode and BHE#,Odd EEPROM CE#,Active low when ROM selected and BHE# low
+RD#,Both EEPROM OE#,Read strobe
+Logic high,Both EEPROM WE#,Read-only operation
+CPU DT/R,74LS245 DIR,CPU on A side
+CPU DEN#,74LS245 OE#,Active low

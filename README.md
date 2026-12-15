@@ -4,7 +4,7 @@
 
 A discrete-logic implementation of an Intel 8086 microprocessor system, built on solderless breadboards to explore multiplexed buses, memory interfacing, control signals and external EEPROM programming.
 
-<p align="center"><img src="images/hardware/assembled-system.jpg" width="700" alt="Original assembled 8086 hardware with labeled ICs"></p>
+<p align="center"><img src="images/hardware/assembled-system.jpg" width="420" alt="Original assembled 8086 hardware with labeled ICs"></p>
 <p align="center"><em>Original team prototype — recovered from the project report, page 6 (reduced-resolution preview).</em></p>
 
 ## Project overview
@@ -41,9 +41,9 @@ See the [bill of materials](hardware/bom.csv) and [hardware design notes](docs/h
 
 | Initial processor setup | Control-signal setup |
 |---|---|
-| <img src="images/hardware/cpu-assembly.jpg" width="300" alt="8086 on breadboard"> | <img src="images/hardware/clock-reset-setup.jpg" width="350" alt="Lab trainer and probes"> |
+| <img src="images/hardware/cpu-assembly.jpg" width="200" alt="8086 on breadboard"> | <img src="images/hardware/clock-reset-setup.jpg" width="200" alt="Lab trainer and probes"> |
 | **Oscilloscope observation** | **EEPROM programming** |
-| <img src="images/hardware/oscilloscope.jpg" width="330" alt="Original oscilloscope waveforms"> | <img src="images/hardware/programmer-software.jpg" width="350" alt="Original EEPROM software"> |
+| <img src="images/hardware/oscilloscope.jpg" width="200" alt="Original oscilloscope waveforms"> | <img src="images/hardware/programmer-software.jpg" width="200" alt="Original EEPROM software"> |
 
 The report documents clock, ALE and RESET observation, and an EEPROM erase/write/verify workflow. No raw traces, clock frequency, ROM dump, original assembly source, or verified end-to-end instruction execution log were preserved. The photographs establish the physical work; they do not independently establish a successful ROM boot. See [validation notes](docs/validation.md).
 

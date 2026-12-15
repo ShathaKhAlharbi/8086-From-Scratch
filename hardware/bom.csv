@@ -1,0 +1,13 @@
+component,role,reported_quantity,evidence_status,proposed_extension
+Intel 8086,CPU,1,Photographed,1
+74LS373,Address latch,2,Two lower latches described; third shown in reference diagram,3
+74LS245,Data transceiver,2,Described and labeled in photo,2
+74LS244,Control buffer,Not specified,Described; report labels inconsistent,1 optional
+74LS138,Address decoder,1,Described and labeled,1 plus qualifying logic
+AT28C64B,8 KiB x 8 EEPROM,Not confirmed,At least one labeled,2
+8255A,PPI,1,Schematic only,1 optional
+Seven-segment display,Visual output,1,Schematic only,1 optional plus drivers/resistors
+Function generator,Clock/reset,Not specified,Described,Verified clock/reset generator
+Tektronix TDS 2024C,Oscilloscope,1,Photographed,Lab instrument
+Breadboard and jumpers,Interconnection,Assorted,Photographed,Assorted
+5 V supply,Power,1,Described,Regulated supply plus decoupling
