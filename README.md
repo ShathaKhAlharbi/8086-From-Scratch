@@ -4,8 +4,8 @@
 
 A discrete-logic implementation of an Intel 8086 microprocessor system, built on solderless breadboards to explore multiplexed buses, memory interfacing, control signals and external EEPROM programming.
 
-<p align="center"><img src="images/hardware/assembled-system.jpg" width="420" alt="Original assembled 8086 hardware with labeled ICs"></p>
-<p align="center"><em>Original team prototype — recovered from the project report, page 6 (reduced-resolution preview).</em></p>
+![Original assembled 8086 hardware with labeled ICs](images/hardware/assembled-system.jpg)
+*Original team prototype — recovered from the project report, page 6 (reduced-resolution preview).*
 
 ## Project overview
 
@@ -41,9 +41,11 @@ See the [bill of materials](hardware/bom.csv) and [hardware design notes](docs/h
 
 | Initial processor setup | Control-signal setup |
 |---|---|
-| <img src="images/hardware/cpu-assembly.jpg" width="200" alt="8086 on breadboard"> | <img src="images/hardware/clock-reset-setup.jpg" width="200" alt="Lab trainer and probes"> |
+| ![8086 on breadboard](images/hardware/cpu-assembly.jpg) | ![Lab trainer and probes](images/hardware/clock-reset-setup.jpg) |
 | **Oscilloscope observation** | **EEPROM programming** |
-| <img src="images/hardware/oscilloscope.jpg" width="200" alt="Original oscilloscope waveforms"> | <img src="images/hardware/programmer-software.jpg" width="200" alt="Original EEPROM software"> |
+| ![Original oscilloscope waveforms](images/hardware/oscilloscope.jpg) | ![Original EEPROM software](images/hardware/programmer-software.jpg) |
+
+For more original photographs, see [hardware image gallery](images/hardware/).
 
 The report documents clock, ALE and RESET observation, and an EEPROM erase/write/verify workflow. No raw traces, clock frequency, ROM dump, original assembly source, or verified end-to-end instruction execution log were preserved. The photographs establish the physical work; they do not independently establish a successful ROM boot. See [validation notes](docs/validation.md).
 
